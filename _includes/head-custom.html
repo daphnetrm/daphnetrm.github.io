@@ -1,0 +1,30 @@
+<style>
+  /* Palette sauge, construite à partir de #9caf88 */
+  html:not([data-mode]),
+  html[data-mode='light'] {
+    --main-bg: #f0f3ed;               /* fond de page : sauge à 15 % */
+    --topbar-bg: #f0f3ed;             /* barre du haut */
+    --card-bg: #f7f9f6;               /* cartes : sauge à 8 % */
+
+    --sidebar-bg: #9caf88;            /* barre latérale : ta sauge */
+    --sidebar-hover-bg: #b0bfa0;      /* survol : sauge éclaircie */
+    --sidebar-border-color: #8a9d76;  /* séparateurs : sauge assombrie */
+    --sidebar-muted-color: #3b4631;   /* texte de la barre latérale */
+    --sidebar-active-color: #232b1c;  /* élément sélectionné */
+    --site-title-color: #232b1c;
+    --site-subtitle-color: #3b4631;
+
+    --link-color: #4e5844;            /* liens : sauge foncée (lisible) */
+  }
+
+  /* Taille de l'avatar */
+  #sidebar #avatar {
+    width: 9rem !important;
+    height: 9rem !important;
+  }
+  #sidebar #avatar img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover;
+  }
+</style>
