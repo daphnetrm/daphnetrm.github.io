@@ -4,6 +4,9 @@ icon: fas fa-stream
 order: 1
 ---
 
+# Programming in Java (advanced)
+## 2026
+I was an assistant professor at Ecole Polytechnique where I was in charge of teaching Java to first year students. 
 
 # Introduction to C Programming
 ## 2023-2025
