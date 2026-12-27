@@ -1,30 +1,28 @@
 <style>
   /* Palette sauge, construite à partir de #9caf88 */
-  html:not([data-mode]),
-  html[data-mode='light'] {
-    --main-bg: #f0f3ed;               /* fond de page : sauge à 15 % */
-    --topbar-bg: #f0f3ed;             /* barre du haut */
-    --card-bg: #f7f9f6;               /* cartes : sauge à 8 % */
-
-    --sidebar-bg: #9caf88;            /* barre latérale : ta sauge */
-    --sidebar-hover-bg: #b0bfa0;      /* survol : sauge éclaircie */
-    --sidebar-border-color: #8a9d76;  /* séparateurs : sauge assombrie */
-    --sidebar-muted-color: #3b4631;   /* texte de la barre latérale */
-    --sidebar-active-color: #232b1c;  /* élément sélectionné */
-    --site-title-color: #232b1c;
-    --site-subtitle-color: #3b4631;
-
-    --link-color: #4e5844;            /* liens : sauge foncée (lisible) */
+  html, html[data-mode] {
+    --main-bg: #f0f3ed !important;
+    --topbar-bg: #f0f3ed !important;
+    --card-bg: #f7f9f6 !important;
+    --sidebar-bg: #9caf88 !important;
+    --sidebar-muted-color: #3b4631 !important;
+    --sidebar-active-color: #232b1c !important;
+    --link-color: #4e5844 !important;
   }
+
+  body,
+  #main-wrapper,
+  #main-wrapper > .container { background: #f0f3ed !important; }
+  #topbar-wrapper { background: #f0f3ed !important; }
+  #sidebar { background: #9caf88 !important; }
+  #sidebar a,
+  #sidebar .site-title,
+  #sidebar .site-subtitle { color: #232b1c !important; }
+  .card,
+  .post-preview { background: #f7f9f6 !important; }
+  a:not(.btn) { color: #4e5844; }
 
   /* Taille de l'avatar */
-  #sidebar #avatar {
-    width: 9rem !important;
-    height: 9rem !important;
-  }
-  #sidebar #avatar img {
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: cover;
-  }
+  #sidebar #avatar { width: 9rem !important; height: 9rem !important; }
+  #sidebar #avatar img { width: 100% !important; height: 100% !important; object-fit: cover; }
 </style>
